@@ -139,13 +139,16 @@ details p { margin: 0 10px 17px 17px; }
 .policy section p + p { margin-top: 10px; }
 .preview-note { margin-bottom: 28px; padding: 12px 15px; border-left: 3px solid #a1c9e2; background: #edf5fa; font-size: .92rem; }
 
+[lang="zh-CN"] .hero-copy { container-type: inline-size; }
 [lang="zh-CN"] .hero h1 {
-  font-size: clamp(3rem, 6.1vw, 6rem);
-  line-height: 1.12;
-  letter-spacing: -.065em;
+  font-size: min(14cqi, 4.75rem);
+  font-weight: 650;
+  line-height: 1.24;
+  letter-spacing: -.02em;
+  margin-block: 18px 22px;
 }
 [lang="zh-CN"] .page-intro h1 { letter-spacing: -.035em; }
-[lang="zh-CN"] .hero-description { max-width: 27em; }
+[lang="zh-CN"] .hero-description { max-width: 23em; line-height: 1.8; text-wrap: balance; }
 
 @media (max-width: 900px) {
   .shell { width: calc(100% - 56px); }
@@ -164,7 +167,13 @@ details p { margin: 0 10px 17px 17px; }
   .hero { grid-template-columns: 1fr; gap: 31px; padding-block: 44px 18px; }
   .hero-copy { padding-bottom: 0; }
   .hero h1 { font-size: clamp(3.55rem, 12vw, 5.4rem); margin-block: 15px 18px; }
-  [lang="zh-CN"] .hero h1 { font-size: clamp(2.95rem, 11vw, 4.75rem); }
+  [lang="zh-CN"] .hero { padding-top: 36px; }
+  [lang="zh-CN"] .hero-copy { text-align: center; }
+  [lang="zh-CN"] .hero h1 { font-size: min(13cqi, 4rem); margin-block: 14px 16px; padding-left: .5em; }
+  [lang="zh-CN"] .hero-description { margin-inline: auto; font-size: 1rem; }
+  [lang="zh-CN"] .hero-actions, [lang="zh-CN"] .platform { justify-content: center; }
+  [lang="zh-CN"] .platform::before { display: none; }
+  [lang="zh-CN"] .main-nav .language-switch { padding-left: 9px; }
   .hero-actions { margin-top: 22px; }
   .device-stage { border-radius: 20px; }
   .feature-grid { grid-template-columns: 1fr; gap: 20px; margin-top: 21px; }
@@ -176,6 +185,10 @@ details p { margin: 0 10px 17px 17px; }
   .article-layout { grid-template-columns: minmax(0, 1fr); gap: 27px; margin-top: 24px; }
   .page-nav { position: static; }
   .inner-page { padding-bottom: 55px; }
+}
+
+@media (max-width: 370px) {
+  [lang="zh-CN"] .main-nav a[aria-current="page"][href="./index.html"] { display: none; }
 }
 
 @media (max-width: 350px) {

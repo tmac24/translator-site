@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SnapReport · 现场照片与 PDF 报告</title><meta name="description" content="现场照片与 PDF 报告 | Photo reports for iPhone"><link rel="icon" href="assets/AppIcon.jpg"><link rel="stylesheet" href="style.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapReport · Photo reports for iPhone</title><meta name="description" content="现场照片与 PDF 报告 | Photo reports for iPhone"><link rel="icon" href="assets/AppIcon.jpg"><link rel="stylesheet" href="style.css">
 <script>
-function setLang(l){document.documentElement.lang=l;document.title='SnapReport · '+(l==='zh'?'现场照片与 PDF 报告':'Photo reports for iPhone');try{localStorage.setItem('srLang',l)}catch{}}
-let lang=navigator.language.startsWith('zh')?'zh':'en';try{lang=localStorage.getItem('srLang')||lang}catch{}
+function setLang(l){document.documentElement.lang=l;document.title='SnapReport · '+(l==='zh'?'现场照片与 PDF 报告':'Photo reports for iPhone');try{localStorage.setItem('snapreport.language.v2',l)}catch{}}
+let lang='en';try{lang=localStorage.getItem('snapreport.language.v2')||lang}catch{}
 setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':new URLSearchParams(location.search).get('lang')==='zh'?'zh':lang)
 </script></head><body>
 <header><a class="brand" href="index.html"><img src="assets/AppIcon.jpg" alt="">SnapReport</a>

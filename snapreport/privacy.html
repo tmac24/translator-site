@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SnapReport · 隐私政策</title><meta name="description" content="隐私政策 | Privacy policy"><link rel="icon" href="assets/AppIcon.jpg"><link rel="stylesheet" href="style.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SnapReport · Privacy policy</title><meta name="description" content="隐私政策 | Privacy policy"><link rel="icon" href="assets/AppIcon.jpg"><link rel="stylesheet" href="style.css">
 <script>
-function setLang(l){document.documentElement.lang=l;document.title='SnapReport · '+(l==='zh'?'隐私政策':'Privacy policy');try{localStorage.setItem('srLang',l)}catch{}}
-let lang=navigator.language.startsWith('zh')?'zh':'en';try{lang=localStorage.getItem('srLang')||lang}catch{}
+function setLang(l){document.documentElement.lang=l;document.title='SnapReport · '+(l==='zh'?'隐私政策':'Privacy policy');try{localStorage.setItem('snapreport.language.v2',l)}catch{}}
+let lang='en';try{lang=localStorage.getItem('snapreport.language.v2')||lang}catch{}
 setLang(new URLSearchParams(location.search).get('lang')==='en'?'en':new URLSearchParams(location.search).get('lang')==='zh'?'zh':lang)
 </script></head><body>
 <header><a class="brand" href="index.html"><img src="assets/AppIcon.jpg" alt="">SnapReport</a>
